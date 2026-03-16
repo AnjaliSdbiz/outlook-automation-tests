@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OutlookAutomationTests", "OutlookAutomationTests.csproj", "{1D15F4F5-98B6-6F8A-B865-2F19A7EADAEF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1D15F4F5-98B6-6F8A-B865-2F19A7EADAEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D15F4F5-98B6-6F8A-B865-2F19A7EADAEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D15F4F5-98B6-6F8A-B865-2F19A7EADAEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D15F4F5-98B6-6F8A-B865-2F19A7EADAEF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D15663D5-D435-4B1A-8A7D-048255C5AAA1}
+	EndGlobalSection
+EndGlobal

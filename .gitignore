@@ -1,0 +1,18 @@
+
+# Build output
+bin/
+obj/
+
+# Visual Studio / VS Code files
+.vs/
+*.user
+.vscode/
+
+# Environment and secret files — never commit these
+.env
+appsettings.local.json
+secrets.json
+
+# OS files
+Thumbs.db
+.DS_Store
